@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Undangan Pernikahan Abdee & Azizah</title>
+<meta name="description" content="Undangan pernikahan Abdee dan Azizah, 24 April 2026">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C9A564;--gold-light:#e8c98a;--blue:#6BADC8;--blue-light:#A8D5E2;--dark:#4A6472;--cream:#faf7f2;--white:#fff;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Lato',sans-serif;background:var(--cream);color:var(--dark);overflow-x:hidden;}
+.batik-bg{position:relative;}
+.batik-bg::before{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ccircle cx='30' cy='30' r='20' fill='none' stroke='%23C9A564' stroke-width='0.4' opacity='0.3'/%3E%3Ccircle cx='30' cy='30' r='12' fill='none' stroke='%236BADC8' stroke-width='0.3' opacity='0.25'/%3E%3Ccircle cx='0' cy='0' r='8' fill='none' stroke='%23C9A564' stroke-width='0.3' opacity='0.2'/%3E%3Ccircle cx='60' cy='0' r='8' fill='none' stroke='%23C9A564' stroke-width='0.3' opacity='0.2'/%3E%3Ccircle cx='0' cy='60' r='8' fill='none' stroke='%23C9A564' stroke-width='0.3' opacity='0.2'/%3E%3Ccircle cx='60' cy='60' r='8' fill='none' stroke='%23C9A564' stroke-width='0.3' opacity='0.2'/%3E%3Cpath d='M30 10 Q40 20 30 30 Q20 20 30 10Z' fill='none' stroke='%23C9A564' stroke-width='0.4' opacity='0.2'/%3E%3Cpath d='M30 50 Q40 40 30 30 Q20 40 30 50Z' fill='none' stroke='%23C9A564' stroke-width='0.4' opacity='0.2'/%3E%3C/svg%3E");pointer-events:none;z-index:0;}
+.fade-in{opacity:0;transform:translateY(40px);transition:opacity 0.8s ease,transform 0.8s ease;}
+.fade-in.visible{opacity:1;transform:translateY(0);}
+.fade-in.hidden{opacity:0;transform:translateY(40px);}
+/* HERO */
+#hero{position:relative;height:100vh;min-height:600px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;}
+#hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;z-index:0;}
+#hero .overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(74,100,114,0.92) 0%,rgba(74,100,114,0.4) 50%,transparent 100%);z-index:1;}
+#hero .hero-content{position:relative;z-index:2;text-align:center;padding:2.5rem 1.5rem 3.5rem;width:100%;}
+.ornament{color:var(--gold);font-size:1.2rem;letter-spacing:8px;opacity:0.8;margin-bottom:0.5rem;font-family:'Cormorant Garamond',serif;}
+.couple-name{font-family:'Great Vibes',cursive;font-size:clamp(3rem,10vw,6rem);color:var(--white);line-height:1.1;text-shadow:0 2px 20px rgba(0,0,0,0.4);}
+.couple-name span{color:var(--gold-light);}
+.hero-date{font-family:'Cormorant Garamond',serif;font-size:1.1rem;letter-spacing:4px;color:var(--blue-light);margin-top:1rem;text-transform:uppercase;}
+.scroll-hint{margin-top:1.5rem;animation:bounce 2s infinite;}
+.scroll-hint svg{width:28px;height:28px;fill:none;stroke:var(--gold-light);stroke-width:2;}
+@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(8px);}}
+/* BISMILLAH */
+#bismillah{background:linear-gradient(135deg,#1a2d38 0%,#2a4a5a 50%,#1a2d38 100%);padding:4rem 1.5rem;text-align:center;position:relative;}
+#bismillah .arabic{font-size:clamp(1.8rem,6vw,3rem);color:var(--gold-light);font-family:'Cormorant Garamond',serif;line-height:2;margin-bottom:2rem;direction:rtl;}
+#bismillah .divider{width:80px;height:2px;background:linear-gradient(to right,transparent,var(--gold),transparent);margin:1.5rem auto;}
+#bismillah p{color:var(--blue-light);font-size:0.95rem;line-height:1.9;max-width:600px;margin:0 auto;}
+#bismillah .invite-to{color:var(--gold-light);font-family:'Cormorant Garamond',serif;font-size:1.4rem;margin-top:1.5rem;}
+/* MEMPELAI */
+#mempelai{padding:5rem 1.5rem;text-align:center;background:var(--cream);}
+.section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,5vw,2.8rem);color:var(--dark);margin-bottom:0.5rem;}
+.section-title span{color:var(--blue);}
+.couple-grid{display:grid;grid-template-columns:1fr;gap:2.5rem;max-width:700px;margin:3rem auto 0;}
+@media(min-width:640px){.couple-grid{grid-template-columns:1fr 1fr;align-items:start;}}
+.bride-groom-card{display:flex;flex-direction:column;align-items:center;}
+.portrait-frame{width:220px;height:280px;border-radius:50% 50% 45% 45%;overflow:hidden;border:4px solid var(--gold);box-shadow:0 8px 32px rgba(201,165,100,0.3);margin:0 auto 1.5rem;position:relative;}
+.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:top center;}
+.person-name{font-family:'Great Vibes',cursive;font-size:2.2rem;color:var(--dark);line-height:1.2;}
+.person-title{font-family:'Cormorant Garamond',serif;font-size:0.9rem;color:var(--blue);letter-spacing:1px;margin:0.3rem 0;}
+.person-parents{font-size:0.85rem;color:var(--dark);opacity:0.75;line-height:1.6;margin-top:0.5rem;}
+.person-parents strong{color:var(--dark);opacity:1;}
+.ampersand{font-family:'Great Vibes',cursive;font-size:4rem;color:var(--gold);text-align:center;line-height:1;}
+/* DETAIL */
+#detail{background:linear-gradient(135deg,#2a4a5a,#1a2d38);padding:5rem 1.5rem;text-align:center;position:relative;}
+#detail .section-title{color:var(--white);}
+#detail .section-title span{color:var(--gold);}
+.date-card{background:rgba(255,255,255,0.05);border:1px solid rgba(201,165,100,0.3);border-radius:20px;padding:2.5rem;max-width:400px;margin:2.5rem auto;backdrop-filter:blur(10px);}
+.date-big{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,12vw,5.5rem);color:var(--gold-light);line-height:1;font-weight:600;}
+.date-month{font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--white);letter-spacing:3px;text-transform:uppercase;}
+.date-year{font-size:1rem;color:var(--blue-light);letter-spacing:2px;}
+.date-day{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--gold);margin-top:1rem;}
+.detail-grid{display:grid;grid-template-columns:1fr;gap:1.5rem;max-width:600px;margin:2rem auto 0;}
+@media(min-width:480px){.detail-grid{grid-template-columns:1fr 1fr;}}
+.detail-card{background:rgba(255,255,255,0.07);border:1px solid rgba(201,165,100,0.2);border-radius:14px;padding:1.5rem 1.2rem;text-align:center;}
+.detail-icon{font-size:1.8rem;margin-bottom:0.5rem;}
+.detail-label{font-size:0.75rem;color:var(--blue-light);letter-spacing:2px;text-transform:uppercase;}
+.detail-value{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--white);margin-top:0.3rem;}
+/* LOKASI */
+#lokasi{padding:5rem 1.5rem;text-align:center;background:var(--cream);}
+#qr-code{display:flex;justify-content:center;margin:2rem auto;}
+#qr-code canvas,#qr-code img{border:6px solid var(--white);border-radius:12px;box-shadow:0 8px 24px rgba(74,100,114,0.2);}
+.btn{display:inline-flex;align-items:center;gap:0.5rem;background:linear-gradient(135deg,var(--blue),var(--dark));color:var(--white);text-decoration:none;padding:0.8rem 2rem;border-radius:50px;font-size:0.9rem;font-weight:700;letter-spacing:1px;margin-top:1.5rem;transition:transform 0.2s,box-shadow 0.2s;border:none;cursor:pointer;}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(107,173,200,0.4);}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#a07a3a);}
+.btn-gold:hover{box-shadow:0 8px 20px rgba(201,165,100,0.4);}
+/* REKENING */
+#rekening{background:linear-gradient(135deg,#f5efe4,#e8d9c0);padding:5rem 1.5rem;text-align:center;}
+.bank-grid{display:grid;grid-template-columns:1fr;gap:1.5rem;max-width:700px;margin:2.5rem auto 0;}
+@media(min-width:600px){.bank-grid{grid-template-columns:repeat(3,1fr);}}
+.bank-card{background:var(--white);border-radius:18px;padding:1.8rem 1.2rem;box-shadow:0 4px 20px rgba(74,100,114,0.1);border:1px solid rgba(201,165,100,0.2);transition:transform 0.3s;}
+.bank-card:hover{transform:translateY(-4px);}
+.bank-logo{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:600;color:var(--dark);margin-bottom:0.5rem;}
+.bank-name{font-size:0.75rem;color:var(--dark);opacity:0.6;letter-spacing:1px;text-transform:uppercase;}
+.bank-number{font-size:1.4rem;font-weight:700;color:var(--dark);letter-spacing:2px;margin:0.8rem 0;}
+.bank-holder{font-size:0.85rem;color:var(--dark);opacity:0.7;}
+.copy-btn{display:inline-flex;align-items:center;gap:0.4rem;background:linear-gradient(135deg,var(--gold),#a07a3a);color:var(--white);border:none;padding:0.5rem 1.2rem;border-radius:50px;font-size:0.8rem;cursor:pointer;margin-top:1rem;transition:transform 0.2s;font-weight:700;}
+.copy-btn:hover{transform:scale(1.05);}
+.copy-btn.copied{background:linear-gradient(135deg,#4CAF50,#388E3C);}
+/* GUESTBOOK */
+#guestbook{padding:5rem 1.5rem;text-align:center;background:var(--cream);}
+.gb-form{max-width:500px;margin:2rem auto 0;}
+.gb-form input,.gb-form textarea{width:100%;padding:0.9rem 1.2rem;border:1.5px solid rgba(107,173,200,0.4);border-radius:12px;font-family:'Lato',sans-serif;font-size:0.95rem;background:var(--white);color:var(--dark);margin-bottom:1rem;transition:border-color 0.2s;outline:none;}
+.gb-form input:focus,.gb-form textarea:focus{border-color:var(--blue);}
+.gb-form textarea{min-height:100px;resize:vertical;}
+.messages{max-width:600px;margin:2.5rem auto 0;display:flex;flex-direction:column;gap:1rem;}
+.message-card{background:var(--white);border-radius:14px;padding:1.2rem 1.5rem;text-align:left;border-left:4px solid var(--gold);box-shadow:0 2px 12px rgba(74,100,114,0.08);}
+.message-card .msg-name{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--blue);font-weight:600;}
+.message-card .msg-text{font-size:0.9rem;color:var(--dark);margin-top:0.4rem;line-height:1.6;}
+.message-card .msg-time{font-size:0.75rem;color:var(--dark);opacity:0.4;margin-top:0.5rem;}
+/* FOOTER */
+footer{background:linear-gradient(135deg,#1a2d38,#0d1a22);padding:4rem 1.5rem 2rem;text-align:center;position:relative;overflow:hidden;}
+footer::before{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Ccircle cx='40' cy='40' r='30' fill='none' stroke='%23C9A564' stroke-width='0.5' opacity='0.15'/%3E%3Ccircle cx='40' cy='40' r='18' fill='none' stroke='%236BADC8' stroke-width='0.4' opacity='0.1'/%3E%3C/svg%3E");pointer-events:none;}
+footer .footer-names{font-family:'Great Vibes',cursive;font-size:clamp(2.5rem,8vw,4rem);color:var(--gold-light);position:relative;z-index:1;}
+footer .footer-date{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--blue-light);letter-spacing:3px;margin-top:0.5rem;position:relative;z-index:1;}
+footer .footer-msg{color:rgba(168,213,226,0.6);font-size:0.8rem;margin-top:2rem;position:relative;z-index:1;}
+.gold-divider{width:120px;height:1px;background:linear-gradient(to right,transparent,var(--gold),transparent);margin:1.5rem auto;}
+</style>
+</head>
+<body>
+<!-- HERO -->
+<section id="hero" class="batik-bg">
+  <img src="data:image/jpeg;base64,%%FOTO2_B64%%" alt="Abdee dan Azizah" id="hero-img">
+  <div class="overlay"></div>
+  <div class="hero-content fade-in">
+    <div class="ornament">— ✦ —</div>
+    <div class="couple-name">Abdee <span>&</span> Azizah</div>
+    <div class="hero-date">24 April 2026 • Jumat Mubarok</div>
+    <div class="scroll-hint">
+      <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- BISMILLAH -->
+<section id="bismillah">
+  <div class="arabic fade-in">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+  <div class="divider fade-in"></div>
+  <p class="fade-in">Assalamu'alaikum Warahmatullahi Wabarakatuh<br><br>
+    Dengan memohon rahmat dan ridha Allah Subhanahu Wa Ta'ala, kami bermaksud<br>
+    menyelenggarakan acara pernikahan putra-putri kami.</p>
+  <div class="invite-to fade-in">Turut mengundang Bapak/Ibu/Saudara/i</div>
+</section>
+
+<!-- MEMPELAI -->
+<section id="mempelai" class="batik-bg">
+  <div style="position:relative;z-index:1;">
+    <div class="ornament">— ✦ —</div>
+    <h2 class="section-title fade-in">Kedua Mempelai</h2>
+    <div class="gold-divider"></div>
+    <div class="couple-grid">
+      <div class="bride-groom-card fade-in">
+        <div class="portrait-frame">
+          <img src="data:image/jpeg;base64,%%FOTO1_B64%%" alt="Abdee">
+        </div>
+        <div class="person-name">Abdee Achmad Ivanka</div>
+        <div class="person-title">S.Kom</div>
+        <div class="person-parents">Putra dari:<br>
+          <strong>Bapak Sugeng Adi Suprihasis</strong><br>& <strong>Ibu Windi Astutik</strong></div>
+      </div>
+      <div class="bride-groom-card fade-in">
+        <div class="portrait-frame">
+          <img src="data:image/jpeg;base64,%%FOTO1_B64%%" alt="Azizah" style="object-position:right center;">
+        </div>
+        <div class="person-name">Siti Nur Azizah</div>
+        <div class="person-title">S.Kom</div>
+        <div class="person-parents">Putri dari:<br>
+          <strong>Bapak Fadholi</strong><br>& <strong>Ibu Katmilah</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DETAIL -->
+<section id="detail">
+  <div class="ornament" style="color:var(--gold);">— ✦ —</div>
+  <h2 class="section-title fade-in">Detail Acara <span>Pernikahan</span></h2>
+  <div class="date-card fade-in">
+    <div class="date-big">24</div>
+    <div class="date-month">April</div>
+    <div class="date-year">2026</div>
+    <div class="gold-divider"></div>
+    <div class="date-day">✦ Jumat Mubarok ✦</div>
+  </div>
+  <div class="detail-grid fade-in">
+    <div class="detail-card">
+      <div class="detail-icon">🕐</div>
+      <div class="detail-label">Waktu</div>
+      <div class="detail-value">Jam Bebas</div>
+    </div>
+    <div class="detail-card">
+      <div class="detail-icon">📍</div>
+      <div class="detail-label">Venue</div>
+      <div class="detail-value">Rumah Mempelai Pria<br><small style="font-size:0.8rem;opacity:0.7;">Perum Kemantren Indah, Kec. Rejoso, Kab. Pasuruan</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOKASI -->
+<section id="lokasi">
+  <div class="ornament">— ✦ —</div>
+  <h2 class="section-title fade-in">Lokasi <span>Acara</span></h2>
+  <p class="fade-in" style="margin-top:0.5rem;opacity:0.7;font-size:0.9rem;">Scan QR untuk membuka lokasi</p>
+  <div id="qr-code" class="fade-in"></div>
+  <div class="fade-in">
+    <a href="https://maps.app.goo.gl/mdtLUyFpp11ZveQm6" target="_blank" class="btn">
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Buka Google Maps
+    </a>
+  </div>
+</section>
+
+<!-- REKENING -->
+<section id="rekening">
+  <div class="ornament">— ✦ —</div>
+  <h2 class="section-title fade-in">Kirim <span>Hadiah</span></h2>
+  <p class="fade-in" style="margin-top:0.5rem;opacity:0.7;font-size:0.9rem;">Doa restu Anda adalah hadiah terbaik bagi kami</p>
+  <div class="bank-grid">
+    <div class="bank-card fade-in">
+      <div class="bank-logo" style="color:#005DAA;">BCA</div>
+      <div class="bank-name">Bank Central Asia</div>
+      <div class="bank-number" id="bca-num">0892472961</div>
+      <div class="bank-holder">a.n. Abdee Achmad Ivanka</div>
+      <button class="copy-btn" onclick="copyRek('bca-num',this)">📋 Salin</button>
+    </div>
+    <div class="bank-card fade-in">
+      <div class="bank-logo" style="color:#00A5B5;">SeaBank</div>
+      <div class="bank-name">Sea Bank Indonesia</div>
+      <div class="bank-number" id="sea-num">901845299558</div>
+      <div class="bank-holder">a.n. Abdee Achmad Ivanka</div>
+      <button class="copy-btn" onclick="copyRek('sea-num',this)">📋 Salin</button>
+    </div>
+    <div class="bank-card fade-in">
+      <div class="bank-logo" style="color:#003087;">Mandiri</div>
+      <div class="bank-name">Bank Mandiri</div>
+      <div class="bank-number" id="mdr-num">1440019903860</div>
+      <div class="bank-holder">a.n. Siti Nur Azizah</div>
+      <button class="copy-btn" onclick="copyRek('mdr-num',this)">📋 Salin</button>
+    </div>
+  </div>
+</section>
+
+<!-- GUESTBOOK -->
+<section id="guestbook" class="batik-bg">
+  <div style="position:relative;z-index:1;">
+    <div class="ornament">— ✦ —</div>
+    <h2 class="section-title fade-in">Buku <span>Tamu</span></h2>
+    <p class="fade-in" style="margin-top:0.5rem;opacity:0.7;font-size:0.9rem;">Tuliskan doa dan ucapan untuk kami</p>
+    <div class="gb-form fade-in">
+      <input type="text" id="gb-name" placeholder="Nama Anda" maxlength="60">
+      <textarea id="gb-msg" placeholder="Tulis pesan dan doa untuk kedua mempelai..." maxlength="300"></textarea>
+      <button class="btn btn-gold" onclick="submitMsg()" style="width:100%;justify-content:center;">✉ Kirim Pesan</button>
+    </div>
+    <div class="messages" id="messages-list"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="gold-divider"></div>
+  <div class="footer-names">Abdee & Azizah</div>
+  <div class="footer-date">24 · April · 2026</div>
+  <div class="gold-divider"></div>
+  <div class="footer-msg">Jazakumullahu Khairan Katsiran atas doa dan kehadiran Anda 🤍</div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+// QR Code
+new QRCode(document.getElementById("qr-code"),{text:"https://bit.ly/4cW2hrE",width:180,height:180,colorDark:"#4A6472",colorLight:"#faf7f2",correctLevel:QRCode.CorrectLevel.H});
+
+// IntersectionObserver fade
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){e.target.classList.add('visible');e.target.classList.remove('hidden');}
+    else{e.target.classList.remove('visible');e.target.classList.add('hidden');}
+  });
+},{threshold:0.12});
+document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+
+// Copy rekening
+function copyRek(id,btn){
+  const txt=document.getElementById(id).textContent.trim();
+  navigator.clipboard.writeText(txt).then(()=>{
+    btn.textContent='✓ Tersalin!';btn.classList.add('copied');
+    setTimeout(()=>{btn.textContent='📋 Salin';btn.classList.remove('copied');},2000);
+  });
+}
+
+// Guestbook
+function renderMsgs(){
+  const list=JSON.parse(localStorage.getItem('wedding_msgs')||'[]');
+  const el=document.getElementById('messages-list');
+  el.innerHTML=list.length===0?'<p style="opacity:0.5;font-size:0.85rem;">Belum ada pesan. Jadilah yang pertama!</p>':
+    list.slice().reverse().map(m=>`
+      <div class="message-card">
+        <div class="msg-name">❤ ${m.name}</div>
+        <div class="msg-text">${m.text}</div>
+        <div class="msg-time">${m.time}</div>
+      </div>`).join('');
+}
+function submitMsg(){
+  const name=document.getElementById('gb-name').value.trim();
+  const text=document.getElementById('gb-msg').value.trim();
+  if(!name||!text){alert('Mohon isi nama dan pesan terlebih dahulu.');return;}
+  const list=JSON.parse(localStorage.getItem('wedding_msgs')||'[]');
+  list.push({name,text,time:new Date().toLocaleString('id-ID')});
+  localStorage.setItem('wedding_msgs',JSON.stringify(list));
+  document.getElementById('gb-name').value='';
+  document.getElementById('gb-msg').value='';
+  renderMsgs();
+}
+renderMsgs();
+</script>
+</body>
+</html>

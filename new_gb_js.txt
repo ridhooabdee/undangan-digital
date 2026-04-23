@@ -1,0 +1,49 @@
+﻿function renderMsgs(){
+  const list=JSON.parse(localStorage.getItem('wedding_msgs')||'[]');
+  const el=document.getElementById('messages-list');
+  if(list.length===0){
+    el.innerHTML='<p style="opacity:0.5;font-size:0.85rem;">Belum ada pesan. Jadilah yang pertama!</p>';
+    return;
+  }
+  el.innerHTML=list.slice().reverse().map((m,i)=>{
+    const realIdx=list.length-1-i;
+    return `<div class="message-card">
+      <button class="msg-delete" onclick="deleteMsg(${realIdx})" title="Hapus pesan">&#10005;</button>
+      <div class="msg-name">&#x1F496; ${m.name}</div>
+      <div class="msg-text">${m.text}</div>
+      <div class="msg-time">${m.time}</div>
+    </div>`;
+  }).join('');
+}
+function deleteMsg(idx){
+  if(!confirm('Hapus pesan ini?')) return;
+  const list=JSON.parse(localStorage.getItem('wedding_msgs')||'[]');
+  list.splice(idx,1);
+  localStorage.setItem('wedding_msgs',JSON.stringify(list));
+  renderMsgs();
+}
+function adminClearMsgs(){
+  const pw=prompt('Masukkan password admin untuk menghapus semua pesan:');
+  if(pw===null) return;
+  if(pw==='abdeeazizah2026'){
+    if(confirm('Yakin ingin menghapus SEMUA pesan? Tindakan ini tidak dapat dibatalkan.')){
+      localStorage.removeItem('wedding_msgs');
+      renderMsgs();
+      alert('Semua pesan telah dihapus.');
+    }
+  } else {
+    alert('Password salah.');
+  }
+}
+function submitMsg(){
+  const name=document.getElementById('gb-name').value.trim();
+  const text=document.getElementById('gb-msg').value.trim();
+  if(!name||!text){alert('Mohon isi nama dan pesan terlebih dahulu.');return;}
+  const list=JSON.parse(localStorage.getItem('wedding_msgs')||'[]');
+  list.push({name,text,time:new Date().toLocaleString('id-ID')});
+  localStorage.setItem('wedding_msgs',JSON.stringify(list));
+  document.getElementById('gb-name').value='';
+  document.getElementById('gb-msg').value='';
+  renderMsgs();
+}
+renderMsgs();
